@@ -1,0 +1,3 @@
+# Dr. Pramod A S executive portfolio
+A static responsive site built in semantic HTML, Tailwind CSS 4, and vanilla JavaScript. The published website is in dist/. Run npm install and npx @tailwindcss/cli -i input.css -o dist/assets/styles.css --minify to rebuild CSS. Open dist/index.html or serve the dist folder locally.
+The cropped visual regions use the supplied reference as a CSS sprite. Replace with original high-resolution photographs and verified client details before public release. The enquiry form creates a local copy of an enquiry and does not send it to a server; configure a real recipient or backend before launch.
